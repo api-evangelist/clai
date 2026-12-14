@@ -64,5 +64,131 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Clai is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by stellation) and added to the network as a stub for full-pipeline profiling.
-- https://goclai.com/
+Clai is an AI‑powered deal assistant that streamlines contracts, eSignatures, payments, compliance and follow‑ups. It unifies every stage of a deal—from the first conversation to closing—into a single workspace, helping teams negotiate, execute and manage agreements efficiently.
+
+**Areas:** AI · DealAssistant · Contracts · eSignatures · Payments · Compliance
+
+## Clai on APIs.io
+
+Everything profiled for Clai is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/clai/](https://apis.io/providers/clai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Clai API](https://apis.io/apis/clai/clai-api-2/) — Clai connects real estate developer building launches, Realtor distribution and transaction operations in one coordinated foundation.
+- [Clai API](https://apis.io/apis/clai/clai-api/) — Clai API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-14); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetApiV1KeyResponse](https://apis.io/schemas/clai/clai-get-api-v1-key-response/)
+- [GetApiV1OrgsOrg2Abc123DealsResponse](https://apis.io/schemas/clai/clai-get-api-v1-orgs-org2-abc123-deals-response/)
+- [GetApiV1OrgsOrg2Abc123Deals550E8400E29B41D4A716446655440010P](https://apis.io/schemas/clai/clai-get-api-v1-orgs-org2-abc123-deals550-e8400-e29-b41-d4-a716446655440010-p/)
+- [GetApiV1OrgsOrg2Abc123Deals550E8400E29B41D4A716446655440010R](https://apis.io/schemas/clai/clai-get-api-v1-orgs-org2-abc123-deals550-e8400-e29-b41-d4-a716446655440010-r/)
+- [GetApiV1OrgsOrg2Abc123DocumentUploads550E8400E29B41D4A716446](https://apis.io/schemas/clai/clai-get-api-v1-orgs-org2-abc123-document-uploads550-e8400-e29-b41-d4-a716446/)
+- [GetApiV1OrgsOrg2Abc123TasksResponse](https://apis.io/schemas/clai/clai-get-api-v1-orgs-org2-abc123-tasks-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Clai Context](https://apis.io/jsonld/clai/clai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Clai API Rules](https://apis.io/rules/clai/clai-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Clai Domain Security](https://apis.io/security/clai/clai-domain-security/)
+- [Clai Vulnerability Disclosure](https://apis.io/security/clai/clai-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Clai Plans Pricing](https://apis.io/plans/clai/clai-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://goclai.com/)
+- [Documentation](https://docs.goclai.com/)
+- [Getting started](https://goclai.com/onboarding)
+- [Pricing](https://goclai.com/pricing)
+- [Blog](https://goclai.com/blog)
+- [Security](https://goclai.com/security)
+- [Terms of service](https://goclai.com/tos)
+- [Privacy policy](https://goclai.com/privacy)
+- [Status](https://status.goclai.com/)
+
+## API Evangelist rating
+
+**Kin Score 50.7** — developing · rubric 0.35.0 · scored 2026-12-14
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 57.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 32.6 |
+| Access clarity | 48.5 |
+
+**Agent readiness 33.3** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 25.8** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/clai/](https://apis.io/providers/clai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Clai: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/clai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
